@@ -14,12 +14,12 @@
 <body>
   <a class="skip" href="#main">Skip to main content</a>
   <div class="sizer"><div class="wrap">
-    <span>Text too small?</span>
-    <button type="button" id="bigger">Make it bigger</button>
-    <button type="button" id="smaller">Make it smaller</button>
+    <span>Text size</span>
+    <button type="button" id="bigger">Bigger</button>
+    <button type="button" id="smaller">Smaller</button>
   </div></div>
   <header class="top"><div class="wrap">
-    <a class="name" href="index.html"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 4h44a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H24L10 58V48H8a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z" fill="#2355b8"/><circle cx="21" cy="21" r="4" fill="#fff"/><circle cx="39" cy="21" r="4" fill="#fff"/><path d="M17 31q13 11 26 0" fill="none" stroke="#ffc93c" stroke-width="5" stroke-linecap="round"/></svg><span>Burlingame<br>Tech Tutoring</span></a>
+    <a class="name" href="index.html">Burlingame Tech Tutoring</a>
     <nav aria-label="Main"><ul>
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -29,32 +29,26 @@
     </ul></nav>
   </div></header>
   <main id="main">
-    <div class="page-title sky"><div class="wrap">
-      <div class="words"><h1>Get help</h1><p>Write to us, or come to a class. It’s free either way.</p></div>
-      <svg viewBox="0 0 300 240" aria-hidden="true"><rect x="85" y="30" width="130" height="220" rx="20" fill="#14295c"/><rect x="96" y="48" width="108" height="200" fill="#fff"/><path d="M20 85h140a16 16 0 0 1 16 16v30a16 16 0 0 1-16 16H60l-22 22v-22H20A16 16 0 0 1 4 131v-30A16 16 0 0 1 20 85z" fill="#ffc93c"/><path d="M140 165h140a16 16 0 0 1 16 16v30a16 16 0 0 1-16 16H140a16 16 0 0 1-16-16v-30a16 16 0 0 1 16-16z" fill="#ff8f6b"/><g stroke="#14295c" stroke-width="6" stroke-linecap="round"><path d="M26 107h118M26 125h76M148 187h118M148 205h70"/></g></svg>
-    </div></div>
-    <section class="band"><div class="wrap split start">
+    <section class="intro"><div class="wrap split top-align">
       <div>
-        <h2>Email us</h2>
+        <h1>Get help</h1>
+        <p class="lead">Email us or come to a class. Family members are welcome to write for someone too.</p>
         <p class="email"><a href="mailto:burlingametechtutoring@gmail.com">burlingametechtutoring<wbr>@gmail.com</a></p>
-        <p>Tell us what device you have and what’s going wrong. Family members are welcome to write too.</p>
-        <p><strong>Please don’t send passwords, bank details or Social Security numbers.</strong> We will never ask for them.</p>
+        <p>Please don’t send passwords, bank details or Social Security numbers. We will never ask for them.</p>
       </div>
-      <div class="details">
+      <div>
         <h2>Come to a class</h2>
         <dl class="facts">
           <dt>When</dt><dd>Sundays, 10 to 11 a.m. <span class="todo">Confirm time</span></dd>
-          <dt>Where</dt><dd>Burlingame Parks &amp; Recreation <span class="todo">Add building, room and address</span></dd>
+          <dt>Where</dt><dd>Burlingame Parks &amp; Recreation <span class="todo">Add building and room</span></dd>
           <dt>Cost</dt><dd>Free</dd>
-          <dt>What to bring</dt><dd>Your phone, tablet or laptop, and your questions</dd>
+          <dt>Bring</dt><dd>Your phone, tablet or laptop, and your questions</dd>
         </dl>
       </div>
     </div></section>
-    <section class="band mint"><div class="wrap split start">
-      <div>
-        <h2>Or fill this in</h2>
-        <p>We’ll turn your answers into an email for you to send.</p>
-      </div>
+    <section class="soft"><div class="wrap">
+      <h2>Or fill this in</h2>
+      <p>We’ll turn your answers into an email for you to send.</p>
       <form id="help-form" action="mailto:burlingametechtutoring@gmail.com" method="post" enctype="text/plain">
         <label for="name">Your name</label>
         <input id="name" name="name" autocomplete="name" required>
@@ -68,7 +62,7 @@
     </div></section>
   </main>
   <footer><div class="wrap">
-    <p><strong>Burlingame Tech Tutoring</strong><br>Free technology classes for seniors</p>
+    <p>Burlingame Tech Tutoring. Free technology classes for seniors.</p>
     <p><a href="mailto:burlingametechtutoring@gmail.com">burlingametechtutoring@gmail.com</a></p>
   </div></footer>
 </body>
