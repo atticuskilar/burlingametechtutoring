@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get help | Burlingame Tech Tutoring</title>
+  <meta name="description" content="Contact Burlingame Tech Tutoring or find out when the next free class is.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..800&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="sizer"><div class="wrap">
+    <span>Text too small?</span>
+    <button type="button" id="bigger">Make it bigger</button>
+    <button type="button" id="smaller">Make it smaller</button>
+  </div></div>
+  <header class="top"><div class="wrap">
+    <a class="name" href="index.html"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 4h44a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6H24L10 58V48H8a6 6 0 0 1-6-6V10a6 6 0 0 1 6-6z" fill="#2355b8"/><circle cx="21" cy="21" r="4" fill="#fff"/><circle cx="39" cy="21" r="4" fill="#fff"/><path d="M17 31q13 11 26 0" fill="none" stroke="#ffc93c" stroke-width="5" stroke-linecap="round"/></svg><span>Burlingame<br>Tech Tutoring</span></a>
+    <nav aria-label="Main"><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="partnerships.html">Partnerships</a></li>
+        <li><a href="get-help.html" aria-current="page">Get help</a></li>
+    </ul></nav>
+  </div></header>
+  <main id="main">
+    <div class="page-title sky"><div class="wrap">
+      <div class="words"><h1>Get help</h1><p>Write to us, or come to a class. It’s free either way.</p></div>
+      <svg viewBox="0 0 300 240" aria-hidden="true"><rect x="85" y="30" width="130" height="220" rx="20" fill="#14295c"/><rect x="96" y="48" width="108" height="200" fill="#fff"/><path d="M20 85h140a16 16 0 0 1 16 16v30a16 16 0 0 1-16 16H60l-22 22v-22H20A16 16 0 0 1 4 131v-30A16 16 0 0 1 20 85z" fill="#ffc93c"/><path d="M140 165h140a16 16 0 0 1 16 16v30a16 16 0 0 1-16 16H140a16 16 0 0 1-16-16v-30a16 16 0 0 1 16-16z" fill="#ff8f6b"/><g stroke="#14295c" stroke-width="6" stroke-linecap="round"><path d="M26 107h118M26 125h76M148 187h118M148 205h70"/></g></svg>
+    </div></div>
+    <section class="band"><div class="wrap split start">
+      <div>
+        <h2>Email us</h2>
+        <p class="email"><a href="mailto:burlingametechtutoring@gmail.com">burlingametechtutoring<wbr>@gmail.com</a></p>
+        <p>Tell us what device you have and what’s going wrong. Family members are welcome to write too.</p>
+        <p><strong>Please don’t send passwords, bank details or Social Security numbers.</strong> We will never ask for them.</p>
+      </div>
+      <div class="details">
+        <h2>Come to a class</h2>
+        <dl class="facts">
+          <dt>When</dt><dd>Sundays, 10 to 11 a.m. <span class="todo">Confirm time</span></dd>
+          <dt>Where</dt><dd>Burlingame Parks &amp; Recreation <span class="todo">Add building, room and address</span></dd>
+          <dt>Cost</dt><dd>Free</dd>
+          <dt>What to bring</dt><dd>Your phone, tablet or laptop, and your questions</dd>
+        </dl>
+      </div>
+    </div></section>
+    <section class="band mint"><div class="wrap split start">
+      <div>
+        <h2>Or fill this in</h2>
+        <p>We’ll turn your answers into an email for you to send.</p>
+      </div>
+      <form id="help-form" action="mailto:burlingametechtutoring@gmail.com" method="post" enctype="text/plain">
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="contact">Your phone number or email</label>
+        <input id="contact" name="contact" required>
+        <label for="message">What do you need help with?</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <button class="button" type="submit">Write my email</button>
+        <p class="status" id="form-status" role="status"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer><div class="wrap">
+    <p><strong>Burlingame Tech Tutoring</strong><br>Free technology classes for seniors</p>
+    <p><a href="mailto:burlingametechtutoring@gmail.com">burlingametechtutoring@gmail.com</a></p>
+  </div></footer>
+</body>
+</html>
